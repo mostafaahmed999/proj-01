@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>بورتفوليو شخصي</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- أيقونات Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- الهيدر -->
+  <header>
+    <nav>
+      <h2 class="logo"><i class="fas fa-code"></i> اسمي</h2>
+      <ul>
+        <li><a href="#home">الرئيسية</a></li>
+        <li><a href="#about">عني</a></li>
+        <li><a href="#projects">المشاريع</a></li>
+        <li><a href="#contact">تواصل</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- الرئيسية -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <img src="/imgs/lovepik-character-png-image_400195163_wh1200.png" alt="صورتي" class="profile-img">
+      <h1>أهلاً! أنا <span>اسمك</span></h1>
+      <p>مطور واجهات ويب <i class="fas fa-laptop-code"></i></p>
+      <button onclick="scrollToSection('projects')">شوف مشاريعي</button>
+    </div>
+  </section>
+
+  <!-- عني -->
+  <section id="about" class="about">
+    <h2><i class="fas fa-user"></i> عني</h2>
+    <p>
+      أنا مطور ويب شغوف ببناء مواقع حديثة، سريعة، ومتجاوبة.
+      أحب أستخدم HTML, CSS, JavaScript وأجرب تقنيات حديثة زي React و Tailwind.
+    </p>
+  </section>
+
+  <!-- المشاريع -->
+  <section id="projects" class="projects">
+    <h2><i class="fas fa-briefcase"></i> المشاريع</h2>
+    <div class="project-list">
+      <div class="project-card">
+        <img src="/imgs/1600w-3of3HUKo8R0.webp" alt="مشروع 1">
+        <h3>مشروع 1</h3>
+        <p>وصف قصير للمشروع.</p>
+      </div>
+      <div class="project-card">
+        <img src="/imgs/1600w-3of3HUKo8R0.webp" alt="مشروع 2">
+        <h3>مشروع 2</h3>
+        <p>وصف قصير للمشروع.</p>
+      </div>
+      <div class="project-card">
+        <img src="/imgs/1600w-3of3HUKo8R0.webp" alt="مشروع 3">
+        <h3>مشروع 3</h3>
+        <p>وصف قصير للمشروع.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- التواصل -->
+  <section id="contact" class="contact">
+    <h2><i class="fas fa-envelope"></i> تواصل معي</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="الاسم" required>
+      <input type="email" placeholder="البريد الإلكتروني" required>
+      <textarea placeholder="رسالتك" required></textarea>
+      <button type="submit"><i class="fas fa-paper-plane"></i> إرسال</button>
+    </form>
+
+    <div class="socials">
+      <a href="#"><i class="fab fa-github"></i></a>
+      <a href="#"><i class="fab fa-linkedin"></i></a>
+      <a href="#"><i cl
